@@ -47,9 +47,7 @@ Le travail réalisé comprend les étapes suivantes :
 - Analyse du mécanisme Proof of Authority  
 - Exécution des tests unitaires fournis avec le projet  
 - Analyse détaillée des résultats obtenus  
-- Identification et compréhension des problèmes rencontrés  
-- Versionnement du projet avec Git  
-- Publication du projet sur une repository GitHub  
+- Identification et compréhension des problèmes rencontrés 
 
 L’ensemble du projet a été exécuté et analysé avec succès, malgré certaines limitations liées à l’environnement de test local.
 
